@@ -1,0 +1,13 @@
+# Credentials & results
+*.txt
+!requirements.txt
+resume_v3.cfg
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
